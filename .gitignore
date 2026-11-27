@@ -32,3 +32,6 @@ data/processed/
 PROBLEM.md
 STUDENT_HANDBOOK.md
 GROUP.md
+# Local investigation outputs
+inspection_output.txt
+verification_output.txt
