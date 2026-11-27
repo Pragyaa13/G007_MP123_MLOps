@@ -1,0 +1,34 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Environment variables
+.env
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated data
+data/processed/
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Original assignment documents
+PROBLEM.md
+STUDENT_HANDBOOK.md
+GROUP.md

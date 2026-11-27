@@ -1,0 +1,25 @@
+
+data:
+  train_path: data/raw/train.csv
+  later_path: data/raw/later.csv
+  holdout_path: data/raw/holdout_features.csv
+
+model:
+  target: handle_min
+  random_state: 42
+  test_size: 0.2
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: MP123_Helpline
+  registered_model_name: mp123-model
+
+monitoring:
+  psi_bins: 10
+  retrain_fraction: 0.7
+  improvement_threshold: 0.08
+
+output:
+  model_path: models/model.joblib
+  predictions_path: predictions/holdout_predictions.csv
+  findings_path: reports/findings.yaml
