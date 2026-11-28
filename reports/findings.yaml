@@ -1,7 +1,3 @@
-
-# MP123 findings --- fill in every value, keep every key.
-# The marking tool reads this file.
-
 group_id: "G007"
 problem_id: "MP123"
 
@@ -45,25 +41,25 @@ tracking:
   experiment_name: MP123_Helpline
   best_run_id: "9f2f966138804c07a8626bd3f40bc976"
   registered_model_name: mp123-model
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
   psi:
-    queue_wait_sec: null
-    agent_exp_months: null
-    previous_calls: null
-    issue_count: null
-    hour: null
-    caller_age: null
+    queue_wait_sec: 0.032362
+    agent_exp_months: 3.587608
+    previous_calls: 0.067084
+    issue_count: 0.005554
+    hour: 0.067482
+    caller_age: 0.033348
 
-  most_drifted_feature: null
+  most_drifted_feature: agent_exp_months
 
   mae_by_group:
-    'Team Alpha': null
-    'Team Beta': null
-    'Team Gamma': null
+    "Team Alpha": 1.385549
+    "Team Beta": 1.466147
+    "Team Gamma": 2.602606
 
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+  worst_served_group: "Team Gamma"
+  mae_v1_on_check: 1.903430
+  mae_v2_on_check: 1.724757
+  decision: promote
